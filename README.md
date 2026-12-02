@@ -34,7 +34,7 @@
 
 若 `syncEnabled` 为 `true`，则在动画触发时会将动画同步至附近的玩家，即允许别人看到你的大笑动画（前提是别人也安装了此模组），若为 `false`，则不进行同步。
 
-部分服务端**可能**会拦截此类功能，如果遇到问题，请将此项设置为 `false`，或者联系你的服主。具体参见 [`LaughBeacon.java`](src\main\java\org\aimtostar\nailonglaugh\client\LaughBeacon.java) 等相关代码。
+部分服务端**可能**会拦截此类功能，如果遇到问题，请将此项设置为 `false`，或者联系你的服主。具体参见 [`LaughBeacon.java`](src/main/java/org/aimtostar/nailonglaugh/client/LaughBeacon.java) 等相关代码。
 
 ## 下载
 
