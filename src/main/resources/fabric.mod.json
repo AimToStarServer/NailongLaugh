@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+
+  "name": "${name}",
+  "description": "${description}",
+  "authors": [
+    "AimToStar"
+  ],
+  "contact": {
+    "sources": "https://github.com/AimToStarServer/NailongLaugh"
+  },
+
+  "license": "MIT",
+  "icon": "assets/${id}/icon.png",
+
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "${group}.${id}.NailongLaugh"
+    ],
+    "client": [
+      "${group}.${id}.client.NailongLaughClient"
+    ]
+  },
+  "mixins": [
+    "${id}.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "fabric-api": ">=${fabricVersion}",
+    "minecraft": "${minecraftVersionRange}"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "nailong_laughs": {
+    "sounds": [
+      {
+        "name": "nailonglaugh:nailong_laughs",
+        "stream": false,
+        "attenuation_distance": 64
+      }
+    ]
+  }
+}
